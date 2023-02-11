@@ -5,4 +5,4 @@
 * [PyDoc](PyDoc)
 * [Sphinx](Sphinx)
 * [phpDocumentator](phpDocumentator)
-* [Author](Autor)
+* [Autor](Author)
