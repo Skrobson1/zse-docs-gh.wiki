@@ -3,3 +3,4 @@
 * Phone: 789-456-123
 * School: ZSE, room 201, 2-floor
 * Link RtD: 
+* Sprawozdanie języków: https://github.com/Skrobson1/zse-docs-gh/blob/main/mod27_Sprawozdanie-RtD11.pdf
