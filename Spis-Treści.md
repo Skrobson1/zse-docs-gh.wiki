@@ -2,7 +2,7 @@
 
 ## Podstrony: 
 * [JavaDoc](JavaDoc)
-* PyDoc 
-* Sphinx 
-* phpDocumentator 
-* Autor
+* [PyDoc](PyDoc)
+* [Sphinx](Sphinx)
+* [phpDocumentator](phpDocumentator)
+* [Autor](Autor)
